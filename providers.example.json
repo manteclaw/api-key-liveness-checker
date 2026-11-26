@@ -1,0 +1,1 @@
+{"example-provider":{"env":"EXAMPLE_API_KEY","success_pattern":"\"id\"","test":"curl -s -H 'Authorization: Bearer {key}' https://api.example.com/v1/models"},"openrouter":{"env":"OPENROUTER_API_KEY","success_pattern":"\"data\"","test":"curl -s -H 'Authorization: Bearer {key}' -H 'Content-Type: application/json' https://openrouter.ai/api/v1/auth/key"}}
